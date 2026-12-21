@@ -1,0 +1,88 @@
+{
+  "consoles": [
+    {
+      "shortName": "gc",
+      "emulator": "Dolphin (Standalone)",
+      "commandLabel": "Dolphin",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "wii",
+      "emulator": "Dolphin (Standalone)",
+      "commandLabel": "Dolphin",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "n3ds",
+      "emulator": "Azahar (Standalone)",
+      "commandLabel": "Azahar Play Store",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "nds",
+      "emulator": "melonDS (Standalone)",
+      "commandLabel": "melonDS",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "ps2",
+      "emulator": "ARMSX2 Refresh (Standalone)",
+      "commandLabel": "ARMSX2 Refresh",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "ps3",
+      "emulator": "ARMSX3 (Standalone)",
+      "commandLabel": "ARMSX3",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "psp",
+      "emulator": "PPSSPP (Standalone)",
+      "commandLabel": "PPSSPP",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "psvita",
+      "emulator": "Vita3K (Standalone)",
+      "commandLabel": "Vita3K",
+      "routeType": "fileContent",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "psx",
+      "emulator": "DuckStation (Standalone)",
+      "commandLabel": "DuckStation",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "switch",
+      "emulator": "Eden (Standalone)",
+      "commandLabel": "Eden",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "wiiu",
+      "emulator": "Cemu (Standalone)",
+      "commandLabel": "Cemu",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    },
+    {
+      "shortName": "xbox",
+      "emulator": "X1 BOX (Standalone)",
+      "commandLabel": "X1 BOX",
+      "routeType": "uri",
+      "launchPreference": "Ask"
+    }
+  ]
+}
