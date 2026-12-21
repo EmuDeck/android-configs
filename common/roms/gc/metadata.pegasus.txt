@@ -5,3 +5,4 @@ launch: am start
   -n org.dolphinemu.dolphinemu/.ui.main.MainActivity
   -a android.intent.action.MAIN
   -e AutoStartFile {file.uri}
+  -d {file.uri}
