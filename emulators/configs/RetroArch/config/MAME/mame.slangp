@@ -1,5 +1,5 @@
 shaders = "1"
-shader0 = "../../../../../../data/user/0/com.retroarch/shaders/shaders_slang/crt/shaders/crt-aperture.slangp"
+shader0 = "../../../../../../data/user/0/com.retroarch/shaders/shaders_slang/crt/shaders/crt-aperture.slang"
 alias0 = ""
 wrap_mode0 = "clamp_to_border"
 mipmap_input0 = "false"
