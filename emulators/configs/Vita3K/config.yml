@@ -50,7 +50,7 @@ background-alpha: 0.300000012
 log-level: 6
 cpu-backend: Dynarmic
 cpu-opt: true
-pref-path: /storage/emulated/0/Vita3K/
+pref-path: /storage/emulated/0/Emulation/storage/Vita3K/
 discord-rich-presence: true
 wait-for-debugger: false
 color-surface-debug: false
